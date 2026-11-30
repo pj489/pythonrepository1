@@ -1,0 +1,32 @@
+#this code was made by hand
+
+def testcage()
+cageluser = input("How big is your cage's length?")
+cagewuser = input("How big is your cage's height?")
+cagehuser = input("How big is your cage's width?")
+cagevuser = cageluser * cagewuser + cagehuser
+cagebudgieamount = 1 + (cagevuser - 7500) / 3500
+print("Your cage can house up to " + cagebudgieamount + " budgie(s).")
+
+def testcagematerial()
+cagematerialuser = "Answer '1' if your cage is made out of zinc, lead, or brass. Answer '0' or leave this answer blank if not."
+if cagematerialuser = 1:
+print("Zinc, lead, and brass cages are toxic to budgies.")
+
+def testfood()
+
+
+
+
+
+
+def menu(menuselect)
+testscenario = input("Do you want to test your budgie's cage('1'), food('2'), water('3'), or socialization('4'). Answer '0' to exit. Note: any unsupported input will result in an exit question automatically.")
+match testscenario:
+case1: 
+testcage()
+testcagematerial()
+case2:
+
+
+
