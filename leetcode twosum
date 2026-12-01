@@ -1,6 +1,5 @@
-
-
-def twoSum(self, nums: list[int], target: int) -> list[int]:
+class Solution:
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
         
         arA = []
         firstnum = 0
@@ -21,3 +20,12 @@ def twoSum(self, nums: list[int], target: int) -> list[int]:
                 if secondnum == quantity:
                     firstnum += 1
                     secondnum = firstnum + 1
+                
+        
+      
+        
+        
+                
+                
+        
+            
