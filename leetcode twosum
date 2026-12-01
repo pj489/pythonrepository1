@@ -2,7 +2,7 @@
 
 def twoSum(self, nums: list[int], target: int) -> list[int]:
         
-	      arA = []
+        arA = []
         firstnum = 0
         secondnum = 1
         quantity = 0
