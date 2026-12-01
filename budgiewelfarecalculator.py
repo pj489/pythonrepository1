@@ -1,8 +1,7 @@
-# this code was made by hand in github itself and in the pycode app. note: this was done quickly to add to the portfolio.
-# ideally, the full menu would be "cage('1'), food('2'), water('3'), or socialization('4')" but im worried the application slots will run out
-# this doesn't account for user input type error in the volume calculation yet.
-# the formula for budgie cage requirements (1 + (cagevuser - 7500) / 3500) is from baddog121 on reddit. 
-# another source is https://www.budgiecare.org/budgie-cages.php for the materials. otherwise i have experience with budgies
+# This code was made by hand in github itself and in the pycode app. 
+# Ideally, the full menu would be "cage('1'), food('2'), water('3'), or socialization('4')" 
+# The formula for budgie cage requirements (1 + (cagevuser - 7500) / 3500) is from baddog121 on reddit. 
+# Another source is https://www.budgiecare.org/budgie-cages.php for the materials. Otherwise, I have experience with budgies.
 
 def testcage():
     cageluser = float(input("How big is your cage's length? Type the number only. Use inches. Ex: 30 --   "))
