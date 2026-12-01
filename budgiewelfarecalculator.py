@@ -4,15 +4,31 @@
 # Another source is https://www.budgiecare.org/budgie-cages.php for the materials. Otherwise, I have experience with budgies.
 
 def testcage():
-    cageluser = float(input("How big is your cage's length? Type the number only. Use inches. Ex: 30 --   "))
-    cagewuser = float(input("How big is your cage's height? Type the number only. Use inches. Ex: 18 --   "))
-    cagehuser = float(input("How big is your cage's width? Type the number only. Use inches. Ex: 18 --   "))
+    try:
+        cageluser = float(input("How big is your cage's length? Type the number only. Use inches. Ex: 30 --   "))
+    except ValueError:
+        print("Error: Number value expected. Value will be set to 30.")
+        cageluser = 30
+    try:        
+        cagewuser = float(input("How big is your cage's height? Type the number only. Use inches. Ex: 18 --   "))
+    except ValueError:
+        print("Error: Number value expected. Value will be set to 18.")
+        cagewuser = 18
+    try:
+        cagehuser = float(input("How big is your cage's width? Type the number only. Use inches. Ex: 18 --   "))
+    except ValueError:
+        print("Error: Number value expected. Value will be set to 18.")
+        cagehuser = 18
     cagevuser = cageluser * cagewuser * cagehuser
     cagebudgieamount = 1 + (cagevuser - 7500) / 3500
     print("The volume is " + str(cagevuser) + " cubic inches. Your cage can house up to " + str(cagebudgieamount) + " budgie(s).\n")
     if cagebudgieamount < 1:
         print("This cannot fit a budgie in it. 30L * 18W * 18H is generally recommended for one budgie.\n")
-    cagebarspaceuser = float(input("How many inches of bar space does the cage have? Type the number only. Use inches. Ex: 0.5 --   "))
+    try:
+        cagebarspaceuser = float(input("How many inches of bar space does the cage have? Type the number only. Use inches. Ex: 0.5 --   "))
+    except ValueError:
+        print("Error: Number value expected. Value will be set to 0.5, which is recommended.")
+        cagebarspaceuser = 0.5
     if cagebarspaceuser > 0.5:
         print("This bar space is unsafe for budgies as it is too wide. 0.5 inches is recommended.")
 def testcagematerial():
