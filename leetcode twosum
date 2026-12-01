@@ -1,0 +1,23 @@
+
+
+def twoSum(self, nums: list[int], target: int) -> list[int]:
+        
+	      arA = []
+        firstnum = 0
+        secondnum = 1
+        quantity = 0
+        notsolved = 1
+            
+        for x in nums:
+            quantity += 1
+            
+        while notsolved == 1:
+            if target == (nums[firstnum] + nums[secondnum]):
+                arA = [(firstnum), (secondnum)]
+                notsolved = 0
+                return(arA)
+            else:
+                secondnum += 1
+                if secondnum == quantity:
+                    firstnum += 1
+                    secondnum = firstnum + 1
